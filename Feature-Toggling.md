@@ -1,0 +1,1 @@
+To toggle features on/off you have to execute the `toggleFeature.sh` in the `bin/` directory. The parameters are the feature name and the value of the toggle to set.
