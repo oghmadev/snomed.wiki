@@ -12,4 +12,4 @@ Start the application running ```./start.sh -s```
 
 ### Update node dependencies
 
-To update/download node dependencies run ```./start.sh -s```
+To update/download node dependencies run ```./start.sh -u```
