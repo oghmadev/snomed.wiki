@@ -12,7 +12,7 @@ Start the application running ```./start.sh -s```
 
 ### initialize DB
 
-run bin/load_database.py.
+run ```bin/load_database.py```
 
 ### Update node dependencies
 
