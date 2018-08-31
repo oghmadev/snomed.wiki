@@ -24,7 +24,8 @@ Start the application running ```./start.sh -s```
 
 ## Initialize DB
 1. Go to `bin` directory.
-2. Run `./loadDatabase.sh`
+2. Place the SNOMED CT files under `init/data` (get the files from google drive)
+3. Run `./loadDatabase.sh`
 
 ## Manage containers
 
